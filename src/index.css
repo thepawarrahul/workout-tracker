@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 
+  MUI handles most styles now. 
+  Keeping this file minimal or empty to avoid conflicts.
+  If Tailwind is not used, we can remove the directives above.
+  For now, just resetting to ensure no legacy styles interfere.
+*/
+
+body {
+  margin: 0;
+  padding: 0;
+  /* MUI CssBaseline handles the rest */
+}
